@@ -1,8 +1,8 @@
 {
-  "name": "todos-express-starter",
+  "name": "todos-login-google",
   "version": "0.0.0",
   "private": true,
-  "description": "Starter todo app using Express, Passport, and SQLite for sign in.",
+  "description": "Aplicación web de gestión de tareas pendientes con autenticación vía Google, desarrollada con Express.js, Passport y base de datos SQLite.",
   "keywords": [
     "example",
     "express",
@@ -10,22 +10,18 @@
     "sqlite"
   ],
   "author": {
-    "name": "Jared Hanson",
-    "email": "jaredhanson@gmail.com",
-    "url": "https://www.jaredhanson.me/"
+    "name": "jlg777",
+    "url": "https://github.com/jlg777"
   },
-  "homepage": "https://github.com/passport/todos-express-starter",
+  "homepage": "https://github.com/jlg777/todos-login-google",
   "repository": {
     "type": "git",
-    "url": "git://github.com/passport/todos-express-starter.git"
+    "url": "git://github.com/jlg777/todos-login-google.git"
   },
   "bugs": {
-    "url": "https://github.com/passport/todos-express-starter/issues"
+    "url": "https://github.com/jlg777/todos-login-google/issues"
   },
-  "funding": {
-    "type": "github",
-    "url": "https://github.com/sponsors/jaredhanson"
-  },
+
   "license": "Unlicense",
   "scripts": {
     "start": "node ./bin/www"
